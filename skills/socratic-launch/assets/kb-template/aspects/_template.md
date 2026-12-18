@@ -28,7 +28,8 @@ Entry format: see references/kb-format.md. Get IDs with kb.py next.
 - Reversibility: Easy
 - Revisit when: 
 - Depends on: 
-- Source: 
+- Principles: 
+- Source: User <name> YYYY-MM-DD
 - Confidence: 
 - Lessons: 
 - Tags: 
@@ -47,6 +48,7 @@ Entry format: see references/kb-format.md. Get IDs with kb.py next.
 ### Q-xxx One-line question
 - Status: Open
 - Blocking: No
+- Fork: No
 - Owner: 
 - Due: YYYY-MM-DD
 - Tags: 

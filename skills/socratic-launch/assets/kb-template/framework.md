@@ -1,6 +1,6 @@
 # Framework
 
-Project size: — (S / M / L; see "Current progress" in INDEX.md)
+Project size: — (S / M / L; see "Current progress" in the index)
 
 ## 1. Domain overview
 
@@ -18,7 +18,7 @@ Project size: — (S / M / L; see "Current progress" in INDEX.md)
 
 Main line = aspects that must be settled before work can start or the product can launch (the critical path). The last main-line aspect is always Launch.
 Order: aspects others depend on first, then irreversible or high-risk ones, then the rest.
-Each aspect's status lives in its aspect file; the summary and the dependency graph are in the auto index in INDEX.md.
+Each aspect's status lives in its aspect; the summary and the dependency graph are in the auto index.
 
 | Order | Aspect | Track | Depends on | Risk | Owner | Core questions |
 |---|---|---|---|---|---|---|

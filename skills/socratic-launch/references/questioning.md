@@ -9,6 +9,18 @@
 - Doesn't ask what can be looked up. Check the code, the docs and the web first, then ask with what you found ("The current system uses X. Do we keep it?").
 - Doesn't ask about downstream details while the upstream decision is still open.
 
+## Proposals, principles and forks
+
+The same question asked in two sessions should get the same answer. What makes that happen is not luck but three habits:
+
+1. **Look before proposing.** If a decision in the knowledge base already answers the question, answer from it and cite it (`kb.py find`). Don't propose anew, even if you'd lean another way today; if you think it's wrong, say so and suggest reopening it with the owner.
+2. **Derive the proposal from the principles.** Say which principle the proposal follows ("P-01, ship in 8 weeks, favours the hosted option"). When principles pull in different directions, the higher-priority one wins unless the owner says otherwise.
+3. **Name forks instead of picking a side.** If two options both satisfy the principles and nothing recorded tips the balance, it's a fork. Set out both, each with what it costs and which principle it serves, and record a Q with `Fork: Yes`, owned by the owner. If the owner is the one you're talking to, they can settle it now; otherwise move on. A missing principle is often the real issue: suggest one ("If consistency matters more than freshness, add that as a principle and this settles itself").
+
+A typical fork: "bundle the reference material in the product" (consistent, reviewed once, can go stale) versus "search for it every time" (always current, varies between sessions). Neither is wrong; it depends on what the owner values more. Often the best answer combines them (bundle the stable core, search only for what changes, register what was found as sources), but that, too, is the owner's call.
+
+Members can settle easy-to-reverse decisions. A hard-to-reverse decision settled by a member is recorded as `Proposed` for the owner to confirm.
+
 ## Follow-up toolkit
 
 | Sign | Technique | Example |
@@ -72,3 +84,5 @@ When decisions were imported from the user's documents, don't re-ask them one by
 - Assuming we need a feature because a benchmark has it.
 - Giving a hard-to-reverse decision the same quick treatment as a button colour, or spending five follow-ups on a button colour.
 - Asking the user to repeat what their documents already say.
+- Proposing something different from a decision that's already recorded, instead of answering from it.
+- Quietly picking one side of a fork because the user seemed to expect an answer.
